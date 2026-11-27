@@ -11,3 +11,5 @@ title: Головна
 
 > «Найкращий спосіб передбачити майбутнє — створити його власноруч.»  
 > — *Алан Кей*
+> *Дякую за увагу ! *
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/b3945c3b-d964-4a27-8f45-f37025f89c43" />)
